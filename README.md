@@ -1,0 +1,2 @@
+# Motivasi-Malas
+semangat
